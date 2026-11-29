@@ -1,0 +1,6 @@
+alarm_id,timestamp,plant_id,inverter_id,alarm_code,severity,description
+AL-1001,2026-10-18T09:45:00+05:30,SP-002,INV-002-B,DC_VOLTAGE_LOW,HIGH,DC input voltage below configured operating threshold
+AL-1002,2026-10-18T11:15:00+05:30,SP-002,INV-002-B,POWER_LIMITATION,MEDIUM,Inverter reported active power limitation
+AL-1003,2026-10-19T10:00:00+05:30,SP-002,INV-002-B,DC_VOLTAGE_LOW,HIGH,Repeated DC input voltage warning
+AL-1004,2026-10-07T12:30:00+05:30,SP-001,INV-001-A,GRID_FREQUENCY_WARN,LOW,Grid frequency warning; no sustained output limitation recorded
+AL-1005,2026-10-22T14:15:00+05:30,SP-002,INV-002-A,TEMPERATURE_WARN,MEDIUM,Inverter enclosure temperature warning

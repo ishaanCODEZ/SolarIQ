@@ -1,0 +1,5 @@
+inverter_id,plant_id,rated_capacity_kw
+INV-001-A,SP-001,250.0
+INV-001-B,SP-001,250.0
+INV-002-A,SP-002,150.0
+INV-002-B,SP-002,150.0

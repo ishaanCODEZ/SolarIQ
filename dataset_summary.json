@@ -1,0 +1,12 @@
+{
+  "plants": 2,
+  "inverters": 4,
+  "inverter_readings": 11515,
+  "baseline_readings": 5760,
+  "weather_readings": 5760,
+  "equipment_alarms": 5,
+  "cleaning_records": 4,
+  "maintenance_tickets": 3,
+  "date_range": "2026-10-01 to 2026-10-30",
+  "interval": "15 minutes"
+}

@@ -1,0 +1,4 @@
+ticket_id,plant_id,inverter_id,opened_at,closed_at,issue,priority,status,resolution_notes
+MT-2001,SP-002,INV-002-B,2026-10-18T10:30:00+05:30,2026-10-20T16:00:00+05:30,Investigate repeated DC voltage and power limitation alarms,HIGH,CLOSED,Connector inspection and torque verification recorded; follow-up monitoring requested
+MT-2002,SP-001,INV-001-A,2026-10-06T09:00:00+05:30,2026-10-06T13:00:00+05:30,Routine inverter inspection,LOW,CLOSED,No fault reproduced during inspection
+MT-2003,SP-002,INV-002-A,2026-10-22T14:30:00+05:30,,Inspect inverter enclosure cooling,MEDIUM,OPEN,

@@ -1,0 +1,4 @@
+source_file,issue_type,record_key,expected_behavior
+inverter_readings.csv,MISSING_INTERVALS,INV-001-A around 2026-10-06 05:00-05:30,Flag missing timestamps; do not fill with zero
+inverter_readings.csv,MISSING_INTERVALS,INV-002-B around 2026-10-19 18:00-18:15,Flag missing timestamps; do not infer equipment failure
+equipment_alarms.csv,EVENT_CORRELATION,AL-1001 to AL-1003,Correlate with SP-002 INV-002-B shortfall window

@@ -1,0 +1,5 @@
+cleaning_id,plant_id,cleaned_at,cleaning_type,notes
+CL-001,SP-001,2026-10-05T07:00:00+05:30,ROBOTIC,Scheduled module cleaning
+CL-002,SP-001,2026-10-20T07:00:00+05:30,MANUAL,Manual wash and visual inspection
+CL-003,SP-002,2026-10-03T07:15:00+05:30,MANUAL,Scheduled module cleaning
+CL-004,SP-002,2026-10-24T07:00:00+05:30,MANUAL,Cleaning after scheduled inspection
