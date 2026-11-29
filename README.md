@@ -1,74 +1,151 @@
-# SolarIQ
+# ☀️ SolarIQ — Solar Plant Intelligence Platform
 
-SolarIQ is a starter full-stack project for investigating solar-plant underperformance using uploaded operational data.
+**Monitor. Investigate. Predict. Optimize.**
 
-## Project structure
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://solar-iq-ashen.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/ishaanCODEZ/SolarIQ)
 
-- `frontend/` — React + Vite user interface
-- `backend/` — Java 21 + Spring Boot REST API
-- `analytics/` — Python + FastAPI data-analysis service
-- `database/` — PostgreSQL schema
-- `sample-data/` — synthetic CSV datasets (to be generated in the next implementation step)
-- `documentation/` — architecture and project notes
+SolarIQ is a solar plant intelligence and investigation platform designed to help operators understand plant performance, identify underperformance, monitor inverter health, investigate operational issues, and explore predictive insights through a unified dashboard.
 
-## Prerequisites
+**Live application:** https://solar-iq-ashen.vercel.app
 
-- Node.js 22+ and npm
+## ✨ Key Features
+
+- **Operations Overview:** Fleet-level KPIs, energy generation and performance monitoring.
+- **Solar Atlas:** Interactive schematic plant-location experience with plant selection.
+- **Command Center:** Visual inverter monitoring and operational attention indicators.
+- **Inverter Health:** Inverter-level performance and health analysis.
+- **Predictive Intelligence:** Historical trend-based generation forecasts and anomaly indicators.
+- **Performance Analysis:** Compare actual generation against baseline performance.
+- **Weather & Irradiance:** Explore weather and irradiance data alongside plant performance.
+- **Equipment Alarms:** Review operational alarms and equipment events.
+- **Maintenance:** Explore maintenance records and inspection priorities.
+- **Investigations:** Drill down into potential contributors to underperformance.
+- **Reports:** Executive summaries and downloadable report data.
+
+## 🛠️ Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React, Vite, JavaScript, CSS |
+| Backend | Java 21, Spring Boot |
+| Analytics | Python, FastAPI, Pandas |
+| Database | PostgreSQL |
+| Visualization | Chart.js |
+| Version Control | Git, GitHub |
+| Frontend Hosting | Vercel |
+
+## 🏗️ Project Architecture
+
+```text
+SolarIQ/
+│
+├── frontend/          # React + Vite dashboard
+│   ├── public/data/   # CSV datasets
+│   └── src/           # UI, charts and application logic
+│
+├── backend/           # Java Spring Boot API
+│
+├── analytics/         # Python FastAPI analytics service
+│
+├── database/          # PostgreSQL schema
+│
+├── documentation/     # Project documentation
+│
+└── sample-data/       # Sample operational datasets
+```
+
+## 📊 Analytics Capabilities
+
+- Actual versus baseline generation comparison
+- Inverter performance monitoring
+- Historical anomaly identification
+- Generation trend forecasting
+- Equipment alarm analysis
+- Maintenance prioritization
+- Plant-level performance investigation
+
+## 🚀 Run Locally
+
+### Prerequisites
+
+- Node.js and npm
 - Java JDK 21
-- Apache Maven 3.9+
+- Apache Maven
 - Python 3.11+
-- PostgreSQL 15+ (or a hosted PostgreSQL database)
+- PostgreSQL
 
-## Open in Antigravity
+### 1. Clone the repository
 
-1. Extract the ZIP file to a folder you can easily find, for example `Documents/SolarIQ`.
-2. In Antigravity, choose **File → Open Folder** and select the extracted `SolarIQ` folder.
-3. Open the integrated terminal. Make sure the terminal is at the root `SolarIQ` folder.
+```bash
+git clone https://github.com/ishaanCODEZ/SolarIQ.git
+cd SolarIQ
+```
 
-## Run the frontend
+### 2. Start the frontend
 
-```powershell
+```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite (usually `http://localhost:5173`).
+Open the local Vite URL, usually `http://localhost:5173`.
 
-## Run the Java backend
+### 3. Start the Python analytics service
 
-Open a second terminal at the project root:
+Open another terminal:
+
+```bash
+cd analytics
+python -m venv .venv
+```
+
+Windows PowerShell:
 
 ```powershell
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+### 4. Start the Java backend
+
+Open another terminal:
+
+```bash
 cd backend
 mvn spring-boot:run
 ```
 
-The API health endpoint will be available at `http://localhost:8080/api/health`.
+The Java health endpoint is available at:
 
-## Run the Python analytics service
+`http://localhost:8080/api/health`
 
-Open a third terminal at the project root:
+Configure PostgreSQL connection details using environment variables before starting the backend. Never commit credentials.
 
-```powershell
-cd analytics
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
-```
+## 🧪 Dataset & Demo Notes
 
-The health endpoint will be available at `http://localhost:8000/health`.
+SolarIQ includes synthetic operational datasets for demonstration and analysis.
 
-If PowerShell blocks virtual-environment activation, run this for the current terminal only:
+- The included CSV data is historical synthetic data, not live plant telemetry.
+- Predictive forecasts are based on historical trends and are not guaranteed future generation.
+- Anomaly indicators and maintenance priorities are heuristic investigation aids.
+- The Command Center includes explicitly labelled illustrative demo fault scenarios.
+- Solar Atlas markers are approximate schematic positions, not GPS-accurate locations.
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
-```
+These insights should support investigation rather than be treated as confirmed equipment diagnoses.
 
-## Important
+## 🌱 Project Vision
 
-- The frontend currently uses illustrative demo values. They are not real plant measurements.
-- Database connection, authentication, CSV ingestion, synthetic data generation, baseline calculations, event correlation, and report generation will be implemented step by step.
-- Do not put database passwords, API keys, or other secrets in source files. Use environment variables.
+SolarIQ aims to make solar plant operations more transparent, data-driven, and easier to investigate by bringing performance analytics, equipment monitoring, and operational insights into one platform.
+
+## 👨‍💻 Developer
+
+**Ishaan Mantri**
+
+GitHub: [@ishaanCODEZ](https://github.com/ishaanCODEZ)
+
+---
+
+⭐ If you find this project interesting, consider starring the repository!
